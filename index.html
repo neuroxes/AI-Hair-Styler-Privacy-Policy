@@ -4,356 +4,594 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | AI Hair Styler</title>
+    <title>AI Hair Styler — See Your Next Hairstyle Before You Commit</title>
     <meta name="description"
-        content="Privacy Policy for AI Hair Styler app - Learn how we protect your data and privacy when using our AI-powered hairstyle preview application.">
+        content="AI Hair Styler uses AI to preview hairstyles on your own photo in seconds. Rated 4.9/5 by users. Explore 80+ styles for men, women, and kids on Android and iOS — free to try, private by design.">
     <meta name="robots" content="index, follow">
-    <link rel="stylesheet" href="style.css">
+    <meta property="og:title" content="AI Hair Styler — Future Look Revealed">
+    <meta property="og:description" content="Preview your next haircut with AI before you commit. Rated 4.9/5 · 80+ styles · Available on Android and iOS.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css?v=2">
     <link rel="icon" href="logo.png" type="image/x-icon">
-    <link rel="script" href="script.js">
-
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <a href="#" class="logo">
-                    <img src="logo.png" alt="AI Hair Styler Logo" class="logo-img" style="width: 40px; height: 40px; object-fit: cover;">
-                    <span class="logo-text">AI Hair Styler</span>
-                </a>
-                <nav class="nav-buttons">
-                    <a href="mailto:support@neuroxes.com" class="btn btn-outline">Contact Us</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn btn-primary">Download App</a>
-                </nav>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="#top" class="logo">
+                <img src="logo.png" alt="AI Hair Styler Logo" class="logo-img">
+                <span class="logo-text">AI Hair Styler</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#styles">Styles</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="privacy-policy/index.html">Privacy Policy</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="nav-buttons">
+                    <button type="button" class="btn btn-primary" id="headerGetApp" aria-haspopup="dialog">
+                        <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                        <span class="btn-label">Get the App</span>
+                    </button>
+                </div>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </header>
 
-    <main class="main">
-        <div class="container">
-            <section class="hero">
-                <h1>Privacy Policy</h1>
-                <p>We respect your privacy and are committed to protecting your personal information. Learn how we
-                    handle your data responsibly.</p>
-            </section>
-
-            <section class="meta-info">
-                <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                    <span style="margin-left: 0;"><strong>Effective Date:</strong> September 18, 2025</span>
-                    <span style="margin-right: 0;"><strong>Last Updated:</strong> September 18, 2025</span>
-                </div>
-                </div>
-                </div>
-            </section>
-
-            <div class="content">
-                <div class="content-wrapper" style="margin-left: 40px;">
-                    <aside class="toc">
-                        <h3>Table of Contents</h3>
-                        <ul>
-                            <li><a href="#introduction" class="toc-link">Introduction</a></li>
-                            <li><a href="#information-we-collect" class="toc-link">Information We Collect</a></li>
-                            <li><a href="#how-we-use" class="toc-link">How We Use Information</a></li>
-                            <li><a href="#data-storage" class="toc-link">Data Storage</a></li>
-                            <li><a href="#third-party" class="toc-link">Third-Party Services</a></li>
-                            <li><a href="#data-sharing" class="toc-link">Data Sharing</a></li>
-                            <li><a href="#international-transfers" class="toc-link">International Transfers</a></li>
-                            <li><a href="#your-rights" class="toc-link">Your Rights</a></li>
-                            <li><a href="#childrens-privacy" class="toc-link">Children's Privacy</a></li>
-                            <li><a href="#data-security" class="toc-link">Data Security</a></li>
-                            <li><a href="#data-retention" class="toc-link">Data Retention</a></li>
-                            <li><a href="#policy-changes" class="toc-link">Policy Changes</a></li>
-                            <li><a href="#contact" class="toc-link">Contact Us</a></li>
-                        </ul>
-                    </aside>
-
-                    <article class="article">
-                        <section id="introduction" class="section">
-                            <h2>Introduction</h2>
-                            <p>Welcome to AI Hair Styler ("we," "our," or "us"). We respect your privacy and are
-                                committed to protecting your personal information. This Privacy Policy explains how we
-                                collect, use, store, and protect your information when you use our mobile application
-                                (the "App").</p>
-
-                            <div class="highlight-box">
-                                <p><strong>Important:</strong> By using our App, you agree to the collection and use of
-                                    information in accordance with this Privacy Policy. If you do not agree with our
-                                    policies and practices, please do not use our App.</p>
-                            </div>
-                        </section>
-
-                        <section id="information-we-collect" class="section">
-                            <h2>Information We Collect</h2>
-
-                            <h3>1. User-Provided Images</h3>
-                            <ul>
-                                <li><strong>Photos:</strong> When you upload photos from your device gallery or take
-                                    photos using your camera, these images are processed to generate AI-powered
-                                    hairstyle previews</li>
-                                <li><strong>Processing:</strong> Your photos are temporarily sent to Google's Gemini AI
-                                    API for processing but are <strong>never stored on our servers</strong></li>
-                                <li><strong>Consent:</strong> Before any image is uploaded and processed, you will see a
-                                    consent popup stating: "Your photos are processed securely by AI and never stored"
-                                </li>
-                                <li><strong>Content Safety:</strong> We use Google Vision SafeSearch API to scan
-                                    uploaded images and prevent processing of explicit content. Scan results are not
-                                    stored</li>
-                            </ul>
-
-                            <div class="highlight-box success">
-                                <p><strong>Privacy First:</strong> Your photos are never stored on our servers and are
-                                    immediately discarded after processing.</p>
-                            </div>
-
-                            <h3>2. Automatically Collected Information</h3>
-
-                            <h4>Usage Data (via Google Firebase Analytics)</h4>
-                            <p>We collect anonymized data about how you interact with our App to help us improve your
-                                experience:</p>
-                            <ul>
-                                <li>App interaction events (e.g., 'photo_upload', 'style_previewed',
-                                    'subscription_started')</li>
-                                <li>Technical properties: file_size, face_detected, style_id, user_tier, plan_type,
-                                    price, credits_remaining, pack_size</li>
-                                <li>This data is anonymized and cannot be used to identify you personally</li>
-                            </ul>
-
-                            <h4>Diagnostic Data (via Google Firebase Crashlytics)</h4>
-                            <p>We collect technical information to ensure App stability:</p>
-                            <ul>
-                                <li>Crash logs and error reports</li>
-                                <li>Performance data (e.g., startup time)</li>
-                                <li>This data is anonymized and used solely for technical improvements</li>
-                            </ul>
-
-                            <h3>3. Financial Information</h3>
-                            <ul>
-                                <li><strong>Payment Processing:</strong> All purchases and subscriptions are handled
-                                    through Google Play Billing</li>
-                                <li><strong>No Direct Collection:</strong> We do not collect, process, or store any
-                                    payment information ourselves</li>
-                                <li><strong>Google Play:</strong> All financial data is managed securely by Google Play
-                                    according to their privacy policies</li>
-                            </ul>
-                        </section>
-
-                        <section id="how-we-use" class="section">
-                            <h2>How We Use Your Information</h2>
-                            <p>We use the collected information for the following purposes:</p>
-                            <ul>
-                                <li><strong>Core Functionality:</strong> Processing your photos through AI to generate
-                                    hairstyle previews</li>
-                                <li><strong>App Improvement:</strong> Analyzing usage patterns to enhance features and
-                                    user experience</li>
-                                <li><strong>Technical Maintenance:</strong> Identifying and fixing bugs, crashes, and
-                                    performance issues</li>
-                                <li><strong>Content Safety:</strong> Ensuring inappropriate content is not processed
-                                    through our AI services</li>
-                                <li><strong>Service Delivery:</strong> Managing your subscription status and credit
-                                    balance</li>
-                            </ul>
-                        </section>
-
-                        <section id="data-storage" class="section">
-                            <h2>Data Storage</h2>
-
-                            <h3>Server-Side Storage</h3>
-                            <div class="highlight-box success">
-                                <ul>
-                                    <li><strong>Images:</strong> We do <strong>NOT</strong> store any user images on our
-                                        servers</li>
-                                    <li><strong>Personal Data:</strong> No personally identifiable information is stored
-                                        on our servers</li>
-                                </ul>
-                            </div>
-
-                            <h3>Local Storage (On Your Device)</h3>
-                            <ul>
-                                <li><strong>Saved Previews:</strong> Generated hairstyle previews are saved locally in
-                                    your device's "Saved Styles" gallery</li>
-                                <li><strong>User Preferences:</strong> App settings and preferences are stored locally
-                                </li>
-                                <li><strong>Credit Balance:</strong> Your remaining credits are stored locally on your
-                                    device</li>
-                                <li><strong>User Control:</strong> You can delete saved previews at any time through the
-                                    App's "Saved Styles" section</li>
-                            </ul>
-                        </section>
-
-                        <section id="third-party" class="section">
-                            <h2>Third-Party Services</h2>
-                            <p>Our App integrates with the following third-party services:</p>
-
-                            <h3>Google Gemini AI API</h3>
-                            <ul>
-                                <li><strong>Purpose:</strong> Processing your photos to generate hairstyle previews</li>
-                                <li><strong>Data Shared:</strong> Temporarily uploaded images only</li>
-                                <li><strong>Storage:</strong> Images are not stored by the API provider and are
-                                    discarded after processing</li>
-                                <li><strong>Consent:</strong> Required before each upload</li>
-                            </ul>
-
-                            <h3>Google Firebase (Analytics & Crashlytics)</h3>
-                            <ul>
-                                <li><strong>Purpose:</strong> App analytics and crash reporting</li>
-                                <li><strong>Data Shared:</strong> Anonymized usage and diagnostic data</li>
-                                <li><strong>Privacy:</strong> Data cannot be used to identify individual users</li>
-                            </ul>
-
-                            <h3>Google Play Services</h3>
-                            <ul>
-                                <li><strong>Purpose:</strong> Subscription management and payment processing</li>
-                                <li><strong>Data Handled:</strong> All financial transactions and subscription data</li>
-                                <li><strong>Security:</strong> Managed according to Google's privacy and security
-                                    standards</li>
-                            </ul>
-
-                            <h3>Google Vision SafeSearch API</h3>
-                            <ul>
-                                <li><strong>Purpose:</strong> Content safety scanning</li>
-                                <li><strong>Data Shared:</strong> Uploaded images for safety analysis</li>
-                                <li><strong>Storage:</strong> Scan results are not stored</li>
-                            </ul>
-                        </section>
-
-                        <section id="data-sharing" class="section">
-                            <h2>Data Sharing and Disclosure</h2>
-                            <ul>
-                                <li><strong>No Data Sales:</strong> We do not sell, trade, or rent your personal
-                                    information to third parties</li>
-                                <li><strong>Necessary Sharing:</strong> Information is only shared with the third-party
-                                    services listed above, and only as necessary for App functionality</li>
-                                <li><strong>Legal Requirements:</strong> We may disclose information if required by law
-                                    or to protect our rights and safety</li>
-                            </ul>
-                        </section>
-
-                        <section id="international-transfers" class="section">
-                            <h2>International Data Transfers</h2>
-                            <p>Your information may be processed by Google services on servers located in various
-                                countries. These transfers are protected by:</p>
-                            <ul>
-                                <li>Standard contractual clauses</li>
-                                <li>Google's comprehensive privacy and security measures</li>
-                                <li>Compliance with applicable data protection laws</li>
-                            </ul>
-                        </section>
-
-                        <section id="your-rights" class="section">
-                            <h2>Your Rights and Controls</h2>
-
-                            <h3>Consent Management</h3>
-                            <ul>
-                                <li><strong>Explicit Consent:</strong> You must provide explicit consent before any
-                                    photo processing</li>
-                                <li><strong>Withdrawal:</strong> You can refuse consent for photo processing at any time
-                                </li>
-                            </ul>
-
-                            <h3>Data Control</h3>
-                            <ul>
-                                <li><strong>Local Data:</strong> Delete saved hairstyle previews anytime through the
-                                    "Saved Styles" section</li>
-                                <li><strong>Subscription Management:</strong> Manage subscriptions and view purchase
-                                    history through Google Play Store</li>
-                                <li><strong>Analytics Data:</strong> Contact us for inquiries about your anonymized
-                                    analytics data</li>
-                            </ul>
-
-                            <h3>Communication Preferences</h3>
-                            <ul>
-                                <li><strong>Policy Updates:</strong> We will notify you of material changes to this
-                                    Privacy Policy within the App</li>
-                            </ul>
-                        </section>
-
-                        <section id="childrens-privacy" class="section">
-                            <h2>Children's Privacy</h2>
-                            <div class="highlight-box warning">
-                                <p>Our App is designed for a general audience and is not specifically targeted at
-                                    children. We do not knowingly collect personal information from children under 13
-                                    years of age. If we become aware that we have collected personal information from a
-                                    child under 13, we will take steps to delete such information promptly.</p>
-                            </div>
-                        </section>
-
-                        <section id="data-security" class="section">
-                            <h2>Data Security</h2>
-                            <p>We implement appropriate technical and organizational measures to protect your
-                                information:</p>
-                            <ul>
-                                <li><strong>Encryption:</strong> Data transmission is encrypted using industry-standard
-                                    protocols</li>
-                                <li><strong>Access Controls:</strong> Limited access to data on a need-to-know basis
-                                </li>
-                                <li><strong>Third-Party Security:</strong> We rely on Google's enterprise-grade security
-                                    infrastructure</li>
-                                <li><strong>No Permanent Storage:</strong> User images are never permanently stored</li>
-                            </ul>
-                        </section>
-
-                        <section id="data-retention" class="section">
-                            <h2>Data Retention</h2>
-                            <ul>
-                                <li><strong>Images:</strong> Not stored - immediately discarded after processing</li>
-                                <li><strong>Analytics Data:</strong> Retained according to Firebase Analytics retention
-                                    settings (typically 26 months)</li>
-                                <li><strong>Diagnostic Data:</strong> Retained according to Firebase Crashlytics
-                                    retention settings</li>
-                                <li><strong>Local Data:</strong> Remains on your device until you delete it</li>
-                            </ul>
-                        </section>
-
-                        <section id="policy-changes" class="section">
-                            <h2>Changes to This Privacy Policy</h2>
-                            <p>We may update this Privacy Policy from time to time. When we make material changes, we
-                                will:</p>
-                            <ul>
-                                <li>Update the "Last Updated" date at the top of this policy</li>
-                                <li>Notify you through the App</li>
-                                <li>For significant changes, we may provide additional notice</li>
-                            </ul>
-                            <p>Your continued use of the App after any changes constitutes acceptance of the updated
-                                Privacy Policy.</p>
-                        </section>
-
-                        <section id="contact" class="section">
-                            <h2>Contact Us</h2>
-                            <p>If you have any questions about this Privacy Policy or our privacy practices, please
-                                contact us:</p>
-
-                            <div class="highlight-box">
-                                <p>
-                                    <strong>Email:</strong>
-                                    <a href="mailto:support@neuroxes.com">support@neuroxes.com</a><br>
-                                    <strong>Website:</strong>
-                                    <a href="https://neuroxes.com">https://neuroxes.com</a>
-                                </p>
-
-                                <p style="margin-top: 1rem;"><strong>For technical support or data-related inquiries,
-                                        please include:</strong></p>
-                                <ul style="margin-top: 0.5rem;">
-                                    <li>Your device model and operating system version</li>
-                                    <li>App version number</li>
-                                    <li>Detailed description of your inquiry</li>
-                                </ul>
-                            </div>
-                        </section>
-                    </article>
-                </div>
+    <!-- Store dialog -->
+    <div class="store-dialog-backdrop" id="storeDialogBackdrop" hidden>
+        <div class="store-dialog" role="dialog" aria-modal="true" aria-labelledby="storeDialogTitle">
+            <button type="button" class="store-dialog-close" id="storeDialogClose" aria-label="Close">✕</button>
+            <h3 id="storeDialogTitle">Get AI Hair Styler</h3>
+            <p>Choose your platform to download the app.</p>
+            <div class="store-badges store-badges-modal">
+                <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn-store" aria-label="Get it on Google Play">
+                    <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="#00D4A0" d="M3.6 2.6l9.9 9.9-9.9 9.9c-.4-.25-.6-.7-.6-1.2V3.8c0-.5.2-.95.6-1.2z"/><path fill="#F9AA00" d="M13.5 12.5l3.7-3.7 3.65 2.1c.9.5.9 1.8 0 2.3l-3.65 2.1-3.7-2.8z"/><path fill="#FF3A44" d="M3.6 2.6c.3-.2.7-.2 1.05 0l11.65 6.7-2.75 2.75L3.6 2.6z"/><path fill="#00E188" d="M3.6 21.4c.3.2.7.2 1.05 0l11.65-6.7-2.75-2.75L3.6 21.4z"/></svg>
+                    <span class="btn-store-text"><small>GET IT ON</small>Google Play</span>
+                </a>
+                <a href="https://apps.apple.com/app/id6761592052" class="btn-store" aria-label="Download on the App Store">
+                    <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.462 2.06-1.008 2.7-.63.72-1.65 1.29-2.55 1.22-.12-1.08.42-2.19 1.02-2.85.63-.72 1.71-1.26 2.538-1.29.06.31.09.62-.0.22zM20.4 17.2c-.39.9-.85 1.77-1.5 2.58-.87 1.11-1.77 2.22-3.18 2.25-1.35.03-1.8-.81-3.36-.81-1.56 0-2.07.78-3.33.84-1.35.06-2.37-1.2-3.24-2.31-1.77-2.28-3.15-6.45-1.32-9.27.9-1.41 2.55-2.31 4.32-2.34 1.32-.03 2.55.9 3.36.9.81 0 2.31-1.11 3.9-.945.66.03 2.52.27 3.72 2.01-.09.06-2.22 1.29-2.19 3.87.03 3.09 2.7 4.11 2.73 4.13-.03.09-.42 1.44-1.38 2.85z"/></svg>
+                    <span class="btn-store-text"><small>Download on the</small>App Store</span>
+                </a>
             </div>
         </div>
+    </div>
+
+    <main id="top">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <div class="eyebrow-row">
+                        <span class="eyebrow">✨ Powered by Advanced AI</span>
+                        <span class="eyebrow eyebrow-rating">
+                            <svg viewBox="0 0 24 24" class="star-icon" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                            4.9/5 Rating
+                        </span>
+                    </div>
+                    <h1>See your next hairstyle <span class="text-gradient">before you cut it.</span></h1>
+                    <p class="hero-sub">Upload a photo, pick a style, and watch AI reveal your future look in
+                        seconds. 80+ styles for men, women, and kids — loved by users on Android and iOS.</p>
+
+                    <div class="hero-actions">
+                        <div class="store-badges">
+                            <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn-store" aria-label="Get it on Google Play">
+                                <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="#00D4A0" d="M3.6 2.6l9.9 9.9-9.9 9.9c-.4-.25-.6-.7-.6-1.2V3.8c0-.5.2-.95.6-1.2z"/><path fill="#F9AA00" d="M13.5 12.5l3.7-3.7 3.65 2.1c.9.5.9 1.8 0 2.3l-3.65 2.1-3.7-2.8z"/><path fill="#FF3A44" d="M3.6 2.6c.3-.2.7-.2 1.05 0l11.65 6.7-2.75 2.75L3.6 2.6z"/><path fill="#00E188" d="M3.6 21.4c.3.2.7.2 1.05 0l11.65-6.7-2.75-2.75L3.6 21.4z"/></svg>
+                                <span class="btn-store-text"><small>GET IT ON</small>Google Play</span>
+                            </a>
+                            <a href="https://apps.apple.com/app/id6761592052" class="btn-store" aria-label="Download on the App Store">
+                                <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.462 2.06-1.008 2.7-.63.72-1.65 1.29-2.55 1.22-.12-1.08.42-2.19 1.02-2.85.63-.72 1.71-1.26 2.538-1.29.06.31.09.62-.0.22zM20.4 17.2c-.39.9-.85 1.77-1.5 2.58-.87 1.11-1.77 2.22-3.18 2.25-1.35.03-1.8-.81-3.36-.81-1.56 0-2.07.78-3.33.84-1.35.06-2.37-1.2-3.24-2.31-1.77-2.28-3.15-6.45-1.32-9.27.9-1.41 2.55-2.31 4.32-2.34 1.32-.03 2.55.9 3.36.9.81 0 2.31-1.11 3.9-.945.66.03 2.52.27 3.72 2.01-.09.06-2.22 1.29-2.19 3.87.03 3.09 2.7 4.11 2.73 4.13-.03.09-.42 1.44-1.38 2.85z"/></svg>
+                                <span class="btn-store-text"><small>Download on the</small>App Store</span>
+                            </a>
+                        </div>
+                        <a href="#styles" class="btn btn-ghost btn-lg">Browse Styles</a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="hero-trust-item"><strong>4.9★</strong><span>Average Rating</span></div>
+                        <div class="hero-trust-item"><strong>80+</strong><span>AI Hairstyles</span></div>
+                        <div class="hero-trust-item"><strong>2</strong><span>Platforms — Android &amp; iOS</span></div>
+                        <div class="hero-trust-item"><strong>0</strong><span>Photos Stored</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="phone-mockup">
+                        <img src="assets/_iPhone IOS Store Graphics/1.png" alt="AI Hair Styler app home screen" loading="eager">
+                    </div>
+                    <div class="floating-card card-style-1">
+                        <img src="assets/hairstyles/long_hollywood.webp" alt="Hollywood Waves style preview">
+                        <span>Hollywood Waves</span>
+                    </div>
+                    <div class="floating-card card-style-2">
+                        <img src="assets/hairstyles/quiff_m.webp" alt="Classic Quiff style preview">
+                        <span>Classic Quiff</span>
+                    </div>
+                    <div class="floating-chip chip-1">🔒 Photos never stored</div>
+                    <div class="floating-chip chip-2">⚡ Results in seconds</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social proof strip -->
+        <section class="rating-strip">
+            <div class="container rating-strip-inner">
+                <div class="rating-stars" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                </div>
+                <p class="rating-text"><strong>4.9/5</strong> average rating — loved by users on Android &amp; iOS</p>
+                <span class="rating-divider" aria-hidden="true"></span>
+                <p class="rating-platforms">Available on <strong>Google Play</strong> &amp; the <strong>App Store</strong></p>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section-block" id="how-it-works">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">How It Works</span>
+                    <h2>Three steps to your next look</h2>
+                    <p>No appointments, no commitment. Just upload, choose, and preview.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+                        </div>
+                        <h3>Upload or snap a photo</h3>
+                        <p>Take a clear, front-facing photo or choose one from your gallery. Your image is only used
+                            to generate the preview.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4L12 3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 14l.9 2.3L22 17l-2.1.7L19 20l-.9-2.3L16 17l2.1-.7L19 14z"/></svg>
+                        </div>
+                        <h3>Pick a style or go AI Recommended</h3>
+                        <p>Browse 80+ hairstyles across Male, Female, Male Kids, and Female Kids — or let AI suggest
+                            the best match for your face shape.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                        </div>
+                        <h3>Preview, save, and share</h3>
+                        <p>Get a realistic AI-generated preview in seconds. Save your favorites to "My Styles" and
+                            revisit them anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Style showcase -->
+        <section class="section-block section-tint" id="styles">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Style Library</span>
+                    <h2>A hairstyle for everyone in the family</h2>
+                    <p>Curated AI-generated previews across four categories — tap a tab to explore.</p>
+                </div>
+
+                <div class="style-tabs" role="tablist" aria-label="Hairstyle categories">
+                    <button class="tab-btn active" data-category="male" role="tab" aria-selected="true">Male</button>
+                    <button class="tab-btn" data-category="female" role="tab" aria-selected="false">Female</button>
+                    <button class="tab-btn" data-category="male-kids" role="tab" aria-selected="false">Male Kids</button>
+                    <button class="tab-btn" data-category="female-kids" role="tab" aria-selected="false">Female Kids</button>
+                </div>
+
+                <div class="style-grid" id="styleGrid">
+                    <!-- Male -->
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/fade_m.webp" alt="Modern Fade hairstyle" loading="lazy">
+                        <figcaption>Modern Fade</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/quiff_m.webp" alt="Classic Quiff hairstyle" loading="lazy">
+                        <figcaption>Classic Quiff</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/undercut_m.webp" alt="Undercut hairstyle" loading="lazy">
+                        <figcaption>Undercut</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/man_bun_m.webp" alt="Man Bun hairstyle" loading="lazy">
+                        <figcaption>Man Bun</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/viking_m.webp" alt="Viking Braid hairstyle" loading="lazy">
+                        <figcaption>Viking Braid</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/dread_locks_m.webp" alt="Dreadlocks hairstyle" loading="lazy">
+                        <figcaption>Dreadlocks</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/silver_m.webp" alt="Silver Fox hairstyle" loading="lazy">
+                        <figcaption>Silver Fox</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male">
+                        <img src="assets/hairstyles/slicked_back_m.webp" alt="Slicked Back hairstyle" loading="lazy">
+                        <figcaption>Slicked Back</figcaption>
+                    </figure>
+
+                    <!-- Female -->
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/long_hollywood.webp" alt="Hollywood Waves hairstyle" loading="lazy">
+                        <figcaption>Hollywood Waves</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/pixie_cut.webp" alt="Pixie Cut hairstyle" loading="lazy">
+                        <figcaption>Pixie Cut</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/asymmetrical_bob.webp" alt="Asymmetrical Bob hairstyle" loading="lazy">
+                        <figcaption>Asymmetrical Bob</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/box_braids.webp" alt="Box Braids hairstyle" loading="lazy">
+                        <figcaption>Box Braids</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/halo_braid_f.webp" alt="Halo Braid hairstyle" loading="lazy">
+                        <figcaption>Halo Braid</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/sleek_high_ponytail.webp" alt="Sleek Ponytail hairstyle" loading="lazy">
+                        <figcaption>Sleek Ponytail</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/voluminous_beehive_f.webp" alt="Voluminous Beehive hairstyle" loading="lazy">
+                        <figcaption>Voluminous Beehive</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female" hidden>
+                        <img src="assets/hairstyles/waterfall_braid_f.webp" alt="Waterfall Braid hairstyle" loading="lazy">
+                        <figcaption>Waterfall Braid</figcaption>
+                    </figure>
+
+                    <!-- Male Kids -->
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/fade_with_design_child.webp" alt="Fade with Design kids hairstyle" loading="lazy">
+                        <figcaption>Fade with Design</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/taper_fade_boy.webp" alt="Taper Fade kids hairstyle" loading="lazy">
+                        <figcaption>Taper Fade</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/spiky_hair_child.webp" alt="Spiky Hair kids hairstyle" loading="lazy">
+                        <figcaption>Spiky Hair</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/caesar_cut_child.webp" alt="Caesar Cut kids hairstyle" loading="lazy">
+                        <figcaption>Caesar Cut</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/textured_quiff_boy.webp" alt="Textured Quiff kids hairstyle" loading="lazy">
+                        <figcaption>Textured Quiff</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/side_part_child.webp" alt="Side Part kids hairstyle" loading="lazy">
+                        <figcaption>Side Part</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/curly_afro.webp" alt="Curly Afro kids hairstyle" loading="lazy">
+                        <figcaption>Curly Afro</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="male-kids" hidden>
+                        <img src="assets/hairstyles/faux_hawk.webp" alt="Faux Hawk kids hairstyle" loading="lazy">
+                        <figcaption>Faux Hawk</figcaption>
+                    </figure>
+
+                    <!-- Female Kids -->
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/double_french_braids.webp" alt="Double French Braids kids hairstyle" loading="lazy">
+                        <figcaption>Double French Braids</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/braided_pigtails.webp" alt="Braided Pigtails kids hairstyle" loading="lazy">
+                        <figcaption>Braided Pigtails</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/french_braid_crown.webp" alt="Braid Crown kids hairstyle" loading="lazy">
+                        <figcaption>Braid Crown</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/high_ponytail_with_scrunchie.webp" alt="High Ponytail kids hairstyle" loading="lazy">
+                        <figcaption>High Ponytail</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/headband_braid.webp" alt="Headband Braid kids hairstyle" loading="lazy">
+                        <figcaption>Headband Braid</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/space_buns_fd.webp" alt="Space Buns kids hairstyle" loading="lazy">
+                        <figcaption>Space Buns</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/wavy_bob_with_headband_fd.webp" alt="Wavy Bob kids hairstyle" loading="lazy">
+                        <figcaption>Wavy Bob</figcaption>
+                    </figure>
+                    <figure class="style-card" data-category="female-kids" hidden>
+                        <img src="assets/hairstyles/wispy_pixie_cut.webp" alt="Wispy Pixie kids hairstyle" loading="lazy">
+                        <figcaption>Wispy Pixie</figcaption>
+                    </figure>
+                </div>
+
+                <p class="style-note">+ many more styles inside the app, updated regularly.</p>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section-block" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Why AI Hair Styler</span>
+                    <h2>Built to be fast, fun, and private</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-teal">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"/></svg>
+                        </div>
+                        <h3>Privacy-first by design</h3>
+                        <p>Your photos are processed to generate a preview and never stored on our servers —
+                            discarded immediately after.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-gold">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+                        </div>
+                        <h3>Instant AI previews</h3>
+                        <p>Powered by an advanced AI model to generate a realistic preview of your new look in seconds,
+                            not hours.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-teal">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-9.5-8.5C.5 8.5 2.5 5 6 5c2 0 3.5 1 4 2.5.5-1.5 2-2.5 4-2.5 3.5 0 5.5 3.5 3.5 7.5C19 16.65 12 21 12 21z"/></svg>
+                        </div>
+                        <h3>Content safety scanning</h3>
+                        <p>Every upload is checked for explicit content before processing — safe for the whole
+                            family to use.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-gold">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v16H4V4z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 9h16M9 21V9"/></svg>
+                        </div>
+                        <h3>Save & manage your looks</h3>
+                        <p>Every preview is saved locally to "My Styles" so you can compare, revisit, and share your
+                            favorites anytime.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-teal">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                        </div>
+                        <h3>Styles for the whole family</h3>
+                        <p>Four dedicated categories — Male, Female, Male Kids, and Female Kids — so everyone finds
+                            their look.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-gold">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4L12 3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 14l.9 2.3L22 17l-2.1.7L19 20l-.9-2.3L16 17l2.1-.7L19 14z"/></svg>
+                        </div>
+                        <h3>AI-recommended looks</h3>
+                        <p>Not sure what to try? Let AI recommend the best-matching style based on your face shape.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="section-block section-tint" id="pricing">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Pricing</span>
+                    <h2>Start free. Upgrade when you're ready</h2>
+                    <p>Every account starts with free credits — no card required.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Free</h3>
+                        <div class="price-amount">$0<span>/forever</span></div>
+                        <p class="price-desc">2 credits to get started</p>
+                        <ul class="price-features">
+                            <li>2 AI style previews/mo</li>
+                            <li>Access to all 4 categories</li>
+                            <li>Save styles locally</li>
+                        </ul>
+                        <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn btn-outline btn-block smart-store-link">Get Started</a>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>Standard</h3>
+                        <div class="price-amount">$4.99<span>/mo</span></div>
+                        <p class="price-desc">10 credits every month</p>
+                        <ul class="price-features">
+                            <li>10 AI style previews/mo</li>
+                            <li>No watermark</li>
+                            <li>Ad-free experience</li>
+                        </ul>
+                        <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn btn-outline btn-block smart-store-link">Choose Standard</a>
+                    </div>
+
+                    <div class="price-card price-card-popular">
+                        <span class="price-badge">Most Popular</span>
+                        <h3>Pro</h3>
+                        <div class="price-amount">$9.99<span>/mo</span></div>
+                        <p class="price-desc">25 credits every month</p>
+                        <ul class="price-features">
+                            <li>25 AI style previews/mo</li>
+                            <li>No watermark &amp; ad-free</li>
+                            <li>Early access to new styles</li>
+                        </ul>
+                        <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn btn-primary btn-block smart-store-link">Upgrade to Pro</a>
+                    </div>
+                </div>
+
+                <div class="credit-packs">
+                    <div class="credit-pack-info">
+                        <h4>Need a one-time boost?</h4>
+                        <p>Grab a credit pack anytime — no subscription needed.</p>
+                    </div>
+                    <div class="credit-pack-cards">
+                        <div class="credit-pack-card">
+                            <strong>10 Credits</strong>
+                            <span>$2.99</span>
+                        </div>
+                        <div class="credit-pack-card">
+                            <strong>50 Credits</strong>
+                            <span>$12.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section-block" id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">FAQ</span>
+                    <h2>Good to know</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is my photo safe and private?</span>
+                            <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. Your photo is sent securely to our AI model for processing and is never
+                                stored on our servers — it's discarded immediately after your preview is generated.
+                                Read the full <a href="privacy-policy/index.html">Privacy Policy</a> for details.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is AI Hair Styler free to use?</span>
+                            <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes — every account starts with free credits, no card required. You can upgrade to
+                                Standard or Pro anytime for more monthly credits and extra perks.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How accurate are the AI previews?</span>
+                            <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>AI Hair Styler uses an advanced AI model to map hairstyles onto your face shape and
+                                features for a realistic, personalized preview. For best results, use a clear,
+                                front-facing photo.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can kids use the app too?</span>
+                            <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We offer dedicated Male Kids and Female Kids style libraries. The app is intended for
+                                general audiences and every upload is scanned for content safety before processing.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Which platforms are supported?</span>
+                            <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>AI Hair Styler is available on both Android via <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler">Google Play</a> and iOS via the <a href="https://apps.apple.com/app/id6761592052">App Store</a>, rated 4.9/5 by our users.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="cta-banner">
+            <div class="container cta-content">
+                <div class="cta-rating">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                    <span>4.9/5 · Loved by users on Android &amp; iOS</span>
+                </div>
+                <h2>Your next look is one photo away.</h2>
+                <p>Free to try. No commitment. Discover your best hairstyle today.</p>
+                <div class="store-badges store-badges-cta">
+                    <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn-store btn-store-light" aria-label="Get it on Google Play">
+                        <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="#00D4A0" d="M3.6 2.6l9.9 9.9-9.9 9.9c-.4-.25-.6-.7-.6-1.2V3.8c0-.5.2-.95.6-1.2z"/><path fill="#F9AA00" d="M13.5 12.5l3.7-3.7 3.65 2.1c.9.5.9 1.8 0 2.3l-3.65 2.1-3.7-2.8z"/><path fill="#FF3A44" d="M3.6 2.6c.3-.2.7-.2 1.05 0l11.65 6.7-2.75 2.75L3.6 2.6z"/><path fill="#00E188" d="M3.6 21.4c.3.2.7.2 1.05 0l11.65-6.7-2.75-2.75L3.6 21.4z"/></svg>
+                        <span class="btn-store-text"><small>GET IT ON</small>Google Play</span>
+                    </a>
+                    <a href="https://apps.apple.com/app/id6761592052" class="btn-store btn-store-light" aria-label="Download on the App Store">
+                        <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.462 2.06-1.008 2.7-.63.72-1.65 1.29-2.55 1.22-.12-1.08.42-2.19 1.02-2.85.63-.72 1.71-1.26 2.538-1.29.06.31.09.62-.0.22zM20.4 17.2c-.39.9-.85 1.77-1.5 2.58-.87 1.11-1.77 2.22-3.18 2.25-1.35.03-1.8-.81-3.36-.81-1.56 0-2.07.78-3.33.84-1.35.06-2.37-1.2-3.24-2.31-1.77-2.28-3.15-6.45-1.32-9.27.9-1.41 2.55-2.31 4.32-2.34 1.32-.03 2.55.9 3.36.9.81 0 2.31-1.11 3.9-.945.66.03 2.52.27 3.72 2.01-.09.06-2.22 1.29-2.19 3.87.03 3.09 2.7 4.11 2.73 4.13-.03.09-.42 1.44-1.38 2.85z"/></svg>
+                        <span class="btn-store-text"><small>Download on the</small>App Store</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 AI Hair Styler. All rights reserved.</p>
-            <p>This Privacy Policy is effective as of the date listed above and applies to all users of the AI Hair
-                Styler application.</p>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#top" class="logo">
+                    <img src="logo.png" alt="AI Hair Styler Logo" class="logo-img">
+                    <span class="logo-text">AI Hair Styler</span>
+                </a>
+                <p>Future Look Revealed. AI-powered hairstyle previews for everyone.</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#styles">Styles</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="privacy-policy/index.html">Privacy Policy</a>
+                    <a href="mailto:support@neuroxes.com">Contact Us</a>
+                    <a href="https://neuroxes.com">neuroxes.com</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Get the App</h4>
+                    <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler">Google Play</a>
+                    <a href="https://apps.apple.com/app/id6761592052">App Store</a>
+                    <span class="footer-rating">★★★★★ 4.9/5 rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="footerYear">2025</span> AI Hair Styler by Neuroxes. All rights reserved.</p>
         </div>
     </footer>
-
 
 </body>
 

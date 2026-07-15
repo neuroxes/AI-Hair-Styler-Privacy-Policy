@@ -1,94 +1,200 @@
-// Smooth scrolling for table of contents
 document.addEventListener('DOMContentLoaded', function () {
-    const tocLinks = document.querySelectorAll('.toc-link');
-    const sections = document.querySelectorAll('.section');
 
-    // Handle TOC link clicks
-    tocLinks.forEach(link => {
-        link.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href').substring(1);
-            const targetSection = document.getElementById(targetId);
+    /* ---------- Store links & smart platform detection ---------- */
+    var STORE_LINKS = {
+        android: 'https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler',
+        ios: 'https://apps.apple.com/app/id6761592052'
+    };
 
-            if (targetSection) {
-                targetSection.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-            }
-        });
+    function isIOSDevice() {
+        var ua = navigator.userAgent || '';
+        var isAppleTouch = /iPad|iPhone|iPod/.test(ua);
+        var isIPadOS13 = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+        return isAppleTouch || isIPadOS13;
+    }
+
+    document.querySelectorAll('.smart-store-link').forEach(function (link) {
+        link.href = isIOSDevice() ? STORE_LINKS.ios : STORE_LINKS.android;
     });
 
-    // Update active TOC link on scroll
-    function updateActiveTocLink() {
-        let current = '';
+    /* ---------- Dynamic footer year ---------- */
+    document.querySelectorAll('#footerYear').forEach(function (el) {
+        el.textContent = new Date().getFullYear();
+    });
 
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop;
-            const sectionHeight = section.clientHeight;
+    /* ---------- Header "Get the App" store dialog ---------- */
+    const headerGetApp = document.getElementById('headerGetApp');
+    const storeDialogBackdrop = document.getElementById('storeDialogBackdrop');
+    const storeDialogClose = document.getElementById('storeDialogClose');
 
-            if (window.pageYOffset >= sectionTop - 150) {
-                current = section.getAttribute('id');
-            }
+    if (headerGetApp && storeDialogBackdrop) {
+        function openStoreDialog() {
+            storeDialogBackdrop.hidden = false;
+            document.body.style.overflow = 'hidden';
+        }
+        function closeStoreDialog() {
+            storeDialogBackdrop.hidden = true;
+            document.body.style.overflow = '';
+        }
+
+        headerGetApp.addEventListener('click', openStoreDialog);
+        if (storeDialogClose) {
+            storeDialogClose.addEventListener('click', closeStoreDialog);
+        }
+        storeDialogBackdrop.addEventListener('click', function (e) {
+            if (e.target === storeDialogBackdrop) closeStoreDialog();
         });
-
-        tocLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === '#' + current) {
-                link.classList.add('active');
-            }
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !storeDialogBackdrop.hidden) closeStoreDialog();
         });
     }
 
-    // Throttle scroll events for better performance
-    let ticking = false;
-    function onScroll() {
-        if (!ticking) {
-            requestAnimationFrame(() => {
-                updateActiveTocLink();
-                ticking = false;
+    /* ---------- Sticky header shrink ---------- */
+    const header = document.getElementById('header');
+    function onScrollHeader() {
+        if (!header) return;
+        if (window.scrollY > 12) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    }
+    window.addEventListener('scroll', onScrollHeader, { passive: true });
+    onScrollHeader();
+
+    /* ---------- Mobile nav toggle ---------- */
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+        navToggle.addEventListener('click', function () {
+            const isOpen = navLinks.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            navToggle.classList.toggle('open', isOpen);
+        });
+
+        navLinks.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                navLinks.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
-            ticking = true;
-        }
+        });
     }
 
-    window.addEventListener('scroll', onScroll);
+    /* ---------- Style category tabs ---------- */
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const styleCards = document.querySelectorAll('.style-card');
 
-    // Initialize active link
-    updateActiveTocLink();
+    tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            const category = btn.getAttribute('data-category');
 
-    // Add keyboard navigation for TOC
-    tocLinks.forEach((link, index) => {
-        link.addEventListener('keydown', function (e) {
-            if (e.key === 'ArrowDown' && index < tocLinks.length - 1) {
-                e.preventDefault();
-                tocLinks[index + 1].focus();
-            } else if (e.key === 'ArrowUp' && index > 0) {
-                e.preventDefault();
-                tocLinks[index - 1].focus();
+            tabButtons.forEach(function (b) {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
+            });
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+
+            styleCards.forEach(function (card) {
+                if (card.getAttribute('data-category') === category) {
+                    card.hidden = false;
+                } else {
+                    card.hidden = true;
+                }
+            });
+        });
+    });
+
+    /* ---------- FAQ accordion ---------- */
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(function (item) {
+        const question = item.querySelector('.faq-question');
+        const answer = item.querySelector('.faq-answer');
+
+        question.addEventListener('click', function () {
+            const isOpen = item.classList.contains('open');
+
+            faqItems.forEach(function (other) {
+                other.classList.remove('open');
+                other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                other.querySelector('.faq-answer').style.maxHeight = null;
+            });
+
+            if (!isOpen) {
+                item.classList.add('open');
+                question.setAttribute('aria-expanded', 'true');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
             }
         });
     });
-});
 
-// Add loading animation for better UX
-window.addEventListener('load', function () {
-    document.body.style.opacity = '0';
-    document.body.style.transition = 'opacity 0.3s ease';
+    /* ---------- Scroll reveal ---------- */
+    const revealTargets = document.querySelectorAll(
+        '.step-card, .feature-card, .price-card, .style-card, .faq-item'
+    );
 
-    setTimeout(() => {
-        document.body.style.opacity = '1';
-    }, 100);
-});
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                    entry.target.classList.add('in-view');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
-// Add print styles optimization
-if (window.matchMedia) {
-    const mediaQuery = window.matchMedia('print');
-    mediaQuery.addListener(function (mq) {
-        if (mq.matches) {
-            // Optimize for printing
-            document.body.style.fontSize = '12px';
-            document.body.style.lineHeight = '1.4';
-        }
+        revealTargets.forEach(function (el) {
+            observer.observe(el);
+        });
+    }
+
+    /* ---------- Smooth scroll for in-page anchors ---------- */
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (targetId.length < 2) return;
+            const target = document.querySelector(targetId);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
     });
-}
+
+    /* ---------- Privacy policy: Table of Contents active-link tracking ---------- */
+    const tocLinks = document.querySelectorAll('.toc-link');
+    const policySections = document.querySelectorAll('.article .section');
+
+    if (tocLinks.length && policySections.length) {
+        function updateActiveTocLink() {
+            let current = '';
+            policySections.forEach(function (section) {
+                const sectionTop = section.offsetTop;
+                if (window.pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(function (link) {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        let ticking = false;
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                requestAnimationFrame(function () {
+                    updateActiveTocLink();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+
+        updateActiveTocLink();
+    }
+});

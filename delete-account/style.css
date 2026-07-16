@@ -10,6 +10,13 @@
     --danger-tint: rgba(229, 72, 77, 0.1);
 }
 
+/* An author `display` rule (e.g. display:flex on .da-progress/.da-result)
+   otherwise beats the user-agent's [hidden] { display: none }, so hiding
+   these via the hidden attribute/property would silently no-op without this. */
+[hidden] {
+    display: none !important;
+}
+
 .nav-current {
     color: var(--primary-dark) !important;
     position: relative;

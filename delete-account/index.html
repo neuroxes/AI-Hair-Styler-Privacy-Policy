@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account & Data | AI Hair Styler</title>
+    <meta name="description"
+        content="Permanently delete your AI Hair Styler account and all associated data stored on our servers, using email/password or Google sign-in to verify your identity.">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="../style.css?v=2">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="../logo.png" type="image/x-icon">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="../index.html#top" class="logo">
+                <img src="../logo.png" alt="AI Hair Styler Logo" class="logo-img">
+                <span class="logo-text">AI Hair Styler</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="../index.html#how-it-works">How It Works</a>
+                <a href="../index.html#styles">Styles</a>
+                <a href="../index.html#pricing">Pricing</a>
+                <a href="../index.html#faq">FAQ</a>
+                <a href="../privacy-policy/index.html">Privacy Policy</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="nav-buttons">
+                    <button type="button" class="btn btn-primary" id="headerGetApp" aria-haspopup="dialog">
+                        <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                        <span class="btn-label">Get the App</span>
+                    </button>
+                </div>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Store dialog -->
+    <div class="store-dialog-backdrop" id="storeDialogBackdrop" hidden>
+        <div class="store-dialog" role="dialog" aria-modal="true" aria-labelledby="storeDialogTitle">
+            <button type="button" class="store-dialog-close" id="storeDialogClose" aria-label="Close">✕</button>
+            <h3 id="storeDialogTitle">Get AI Hair Styler</h3>
+            <p>Choose your platform to download the app.</p>
+            <div class="store-badges store-badges-modal">
+                <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler" class="btn-store" aria-label="Get it on Google Play">
+                    <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="#00D4A0" d="M3.6 2.6l9.9 9.9-9.9 9.9c-.4-.25-.6-.7-.6-1.2V3.8c0-.5.2-.95.6-1.2z"/><path fill="#F9AA00" d="M13.5 12.5l3.7-3.7 3.65 2.1c.9.5.9 1.8 0 2.3l-3.65 2.1-3.7-2.8z"/><path fill="#FF3A44" d="M3.6 2.6c.3-.2.7-.2 1.05 0l11.65 6.7-2.75 2.75L3.6 2.6z"/><path fill="#00E188" d="M3.6 21.4c.3.2.7.2 1.05 0l11.65-6.7-2.75-2.75L3.6 21.4z"/></svg>
+                    <span class="btn-store-text"><small>GET IT ON</small>Google Play</span>
+                </a>
+                <a href="https://apps.apple.com/app/id6761592052" class="btn-store" aria-label="Download on the App Store">
+                    <svg viewBox="0 0 24 24" class="btn-store-icon" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.462 2.06-1.008 2.7-.63.72-1.65 1.29-2.55 1.22-.12-1.08.42-2.19 1.02-2.85.63-.72 1.71-1.26 2.538-1.29.06.31.09.62-.0.22zM20.4 17.2c-.39.9-.85 1.77-1.5 2.58-.87 1.11-1.77 2.22-3.18 2.25-1.35.03-1.8-.81-3.36-.81-1.56 0-2.07.78-3.33.84-1.35.06-2.37-1.2-3.24-2.31-1.77-2.28-3.15-6.45-1.32-9.27.9-1.41 2.55-2.31 4.32-2.34 1.32-.03 2.55.9 3.36.9.81 0 2.31-1.11 3.9-.945.66.03 2.52.27 3.72 2.01-.09.06-2.22 1.29-2.19 3.87.03 3.09 2.7 4.11 2.73 4.13-.03.09-.42 1.44-1.38 2.85z"/></svg>
+                    <span class="btn-store-text"><small>Download on the</small>App Store</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main da-main">
+        <div class="container">
+
+            <section class="policy-hero da-hero">
+                <span class="da-hero-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2m2 0v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V7h10z"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M10 11v6M14 11v6"/></svg>
+                </span>
+                <h1>Delete Your Account &amp; Data</h1>
+                <p>Permanently remove your AI Hair Styler account and everything we store about it. This action is
+                    verified, irreversible, and usually takes less than a minute.</p>
+            </section>
+
+            <section class="meta-info">
+                <div class="meta-info-row">
+                    <span><strong>Applies to:</strong> Android &amp; iOS accounts</span>
+                    <span><strong>Processing time:</strong> Immediate</span>
+                </div>
+            </section>
+
+            <div class="da-content">
+
+                <!-- What gets deleted -->
+                <div class="da-info-grid">
+                    <div class="da-info-card">
+                        <div class="da-info-icon da-icon-danger">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86l-8.18 14.18A2 2 0 0 0 3.9 21h16.2a2 2 0 0 0 1.79-2.96L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+                        </div>
+                        <h3>What will be deleted</h3>
+                        <ul>
+                            <li>Your account credit balance &amp; usage history</li>
+                            <li>Your subscription tier, status &amp; renewal records</li>
+                            <li>Any purchased credit packs on file</li>
+                            <li>Linked device &amp; purchase identifiers</li>
+                            <li>Your sign-in profile (Firebase Authentication account)</li>
+                        </ul>
+                    </div>
+                    <div class="da-info-card">
+                        <div class="da-info-icon da-icon-safe">
+                            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"/></svg>
+                        </div>
+                        <h3>What isn't affected</h3>
+                        <ul>
+                            <li>Your photos — we never store them in the first place</li>
+                            <li>Billing history held by Google Play / Apple, managed in their apps</li>
+                            <li>Anonymized analytics already stripped of any identifiers</li>
+                            <li>Styles saved locally on your device (clear these in-app)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box warning da-warning">
+                    <p><strong>This can't be undone.</strong> Once your data is deleted and your account is removed,
+                        we cannot recover your credits, subscription record, or sign-in profile. If you have an
+                        active paid subscription, cancel it from the Google Play Store or App Store first to avoid
+                        being charged again after deletion.</p>
+                </div>
+
+                <!-- Deletion widget -->
+                <div class="da-widget" id="daWidget">
+
+                    <ol class="da-steps" id="daSteps" aria-label="Deletion progress">
+                        <li class="da-step active" data-step="1"><span class="da-step-num">1</span><span class="da-step-label">Verify Identity</span></li>
+                        <li class="da-step" data-step="2"><span class="da-step-num">2</span><span class="da-step-label">Confirm Deletion</span></li>
+                        <li class="da-step" data-step="3"><span class="da-step-num">3</span><span class="da-step-label">Complete</span></li>
+                    </ol>
+
+                    <!-- STEP 1: Verify identity -->
+                    <div class="da-panel" data-panel="1">
+                        <p class="da-panel-intro">Sign in with the method you used to create your account. We use
+                            this only to verify ownership — we never see or store your password.</p>
+
+                        <div class="da-method-tabs" role="tablist" aria-label="Sign-in method">
+                            <button type="button" class="da-tab active" data-method="email" role="tab" aria-selected="true">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 7l8 6 8-6"/></svg>
+                                Email &amp; Password
+                            </button>
+                            <button type="button" class="da-tab" data-method="google" role="tab" aria-selected="false">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.58-5.17 3.58-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.9l-3.87-3a7.4 7.4 0 0 1-4.06 1.16c-3.12 0-5.77-2.11-6.72-4.94H1.29v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.32a7.2 7.2 0 0 1 0-4.63V6.6H1.29a12 12 0 0 0 0 10.8l3.99-3.08z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.6 4.59 1.79l3.44-3.44C17.94 1.19 15.24 0 12 0 7.31 0 3.26 2.69 1.29 6.6l3.99 3.09C6.23 6.86 8.88 4.75 12 4.75z"/></svg>
+                                Google Account
+                            </button>
+                        </div>
+
+                        <form class="da-form" id="daEmailForm" data-method-panel="email">
+                            <label class="da-field">
+                                <span>Email address</span>
+                                <input type="email" name="email" id="daEmail" autocomplete="email" required placeholder="you@example.com">
+                            </label>
+                            <label class="da-field">
+                                <span>Password</span>
+                                <input type="password" name="password" id="daPassword" autocomplete="current-password" required placeholder="••••••••">
+                            </label>
+                            <button type="submit" class="btn btn-primary btn-block" id="daEmailSubmit">
+                                <span class="da-btn-text">Verify &amp; Continue</span>
+                            </button>
+                            <p class="da-hint">Forgot your password? Reset it from the app's sign-in screen, or use
+                                "Google Account" above if that's how you originally signed up.</p>
+                        </form>
+
+                        <div class="da-form" data-method-panel="google" hidden>
+                            <div class="da-google-intro">
+                                <svg viewBox="0 0 24 24" class="da-google-icon" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.58-5.17 3.58-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.9l-3.87-3a7.4 7.4 0 0 1-4.06 1.16c-3.12 0-5.77-2.11-6.72-4.94H1.29v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.32a7.2 7.2 0 0 1 0-4.63V6.6H1.29a12 12 0 0 0 0 10.8l3.99-3.08z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.6 4.59 1.79l3.44-3.44C17.94 1.19 15.24 0 12 0 7.31 0 3.26 2.69 1.29 6.6l3.99 3.09C6.23 6.86 8.88 4.75 12 4.75z"/></svg>
+                                <p>Continue with the same Google Account you used to sign in inside the app. A
+                                    Google sign-in window will open.</p>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-block da-google-btn" id="daGoogleSubmit">
+                                <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.58-5.17 3.58-8.87z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.9l-3.87-3a7.4 7.4 0 0 1-4.06 1.16c-3.12 0-5.77-2.11-6.72-4.94H1.29v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.28 14.32a7.2 7.2 0 0 1 0-4.63V6.6H1.29a12 12 0 0 0 0 10.8l3.99-3.08z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.6 4.59 1.79l3.44-3.44C17.94 1.19 15.24 0 12 0 7.31 0 3.26 2.69 1.29 6.6l3.99 3.09C6.23 6.86 8.88 4.75 12 4.75z"/></svg>
+                                <span class="da-btn-text">Continue with Google</span>
+                            </button>
+                        </div>
+
+                        <p class="da-status" id="daAuthStatus" role="alert" hidden></p>
+                    </div>
+
+                    <!-- STEP 2: Confirm -->
+                    <div class="da-panel" data-panel="2" hidden>
+                        <div class="da-account-chip" id="daAccountChip">
+                            <span class="da-account-avatar" id="daAccountAvatar">?</span>
+                            <div>
+                                <strong id="daAccountEmail">—</strong>
+                                <span>Signed in — identity verified</span>
+                            </div>
+                        </div>
+
+                        <div class="highlight-box da-confirm-box">
+                            <p>You're about to permanently delete this account and all of its data listed above.
+                                There is no recovery once this completes.</p>
+                        </div>
+
+                        <label class="da-checkbox">
+                            <input type="checkbox" id="daAckCheckbox">
+                            <span>I understand this action is permanent and cannot be undone.</span>
+                        </label>
+
+                        <label class="da-field">
+                            <span>Type <strong>DELETE</strong> to confirm</span>
+                            <input type="text" id="daConfirmText" autocomplete="off" placeholder="DELETE">
+                        </label>
+
+                        <div class="da-actions">
+                            <button type="button" class="btn btn-ghost" id="daCancelBtn">Cancel &amp; Sign Out</button>
+                            <button type="button" class="btn da-btn-danger" id="daDeleteBtn" disabled>
+                                <span class="da-btn-text">Delete My Account &amp; Data</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Processing / Result -->
+                    <div class="da-panel da-panel-result" data-panel="3" hidden>
+                        <div class="da-progress" id="daProgress">
+                            <div class="da-spinner" aria-hidden="true"></div>
+                            <ul class="da-progress-list" id="daProgressList">
+                                <li data-task="data">Removing your account data from our database…</li>
+                                <li data-task="subs">Clearing subscription records…</li>
+                                <li data-task="auth">Deleting your sign-in profile…</li>
+                            </ul>
+                        </div>
+
+                        <div class="da-result da-result-success" id="daSuccessResult" hidden>
+                            <div class="da-result-icon da-icon-safe">
+                                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></svg>
+                            </div>
+                            <h3>Your account has been deleted</h3>
+                            <p>All associated data has been permanently removed from our systems. You can close this
+                                page, or return to the homepage below.</p>
+                            <a href="../index.html#top" class="btn btn-primary">Return to Homepage</a>
+                        </div>
+
+                        <div class="da-result da-result-error" id="daErrorResult" hidden>
+                            <div class="da-result-icon da-icon-danger">
+                                <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+                            </div>
+                            <h3>Something went wrong</h3>
+                            <p id="daErrorMessage">We couldn't complete the deletion. Please try again.</p>
+                            <button type="button" class="btn btn-outline" id="daRetryBtn">Try Again</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- FAQ -->
+                <div class="da-faq">
+                    <h3>Common questions</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Why do I need to sign in to delete my account?</span>
+                                <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>We verify ownership before deleting anything so that no one else can delete your
+                                    account on your behalf. Signing in briefly confirms it's really you.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>I have an active subscription — what should I do first?</span>
+                                <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Deleting your account here does not cancel billing through Google Play or the App
+                                    Store. Cancel your subscription from the store you subscribed through first, then
+                                    return here to delete your account and data.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>How long does deletion take?</span>
+                                <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Deletion happens immediately once you confirm — your data and account are removed
+                                    from our database and authentication system right away.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Can I recover my account after deletion?</span>
+                                <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>No. Deletion is permanent and cannot be reversed. You're welcome to create a new
+                                    account at any time by signing up again in the app.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                <span>Something isn't working — who can I contact?</span>
+                                <svg class="faq-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Email <a href="mailto:support@neuroxes.com">support@neuroxes.com</a> with your
+                                    account email and a description of the issue, and we'll help you complete the
+                                    deletion manually.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="../index.html#top" class="logo">
+                    <img src="../logo.png" alt="AI Hair Styler Logo" class="logo-img">
+                    <span class="logo-text">AI Hair Styler</span>
+                </a>
+                <p>Future Look Revealed. AI-powered hairstyle previews for everyone.</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="../index.html#how-it-works">How It Works</a>
+                    <a href="../index.html#styles">Styles</a>
+                    <a href="../index.html#pricing">Pricing</a>
+                    <a href="../index.html#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="../privacy-policy/index.html">Privacy Policy</a>
+                    <a href="index.html" class="nav-current">Delete Account</a>
+                    <a href="mailto:support@neuroxes.com">Contact Us</a>
+                    <a href="https://neuroxes.com">neuroxes.com</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Get the App</h4>
+                    <a href="https://play.google.com/store/apps/details?id=com.neuroxes.aihairstyler">Google Play</a>
+                    <a href="https://apps.apple.com/app/id6761592052">App Store</a>
+                    <span class="footer-rating">★★★★★ 4.9/5 rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="footerYear">2025</span> AI Hair Styler by Neuroxes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
